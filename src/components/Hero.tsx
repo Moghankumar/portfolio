@@ -69,15 +69,16 @@ export default function Hero({
         {/* Role */}
         <p className="text-[clamp(18px,3vw,26px)] text-gray-500 dark:text-gray-400 mb-6 font-light">
           <span className="text-gray-900 dark:text-white font-semibold">Frontend Developer</span> —
-          5+ Years of Experience
+          6+ Years of Experience
         </p>
 
         {/* Description */}
         <p className="text-[15px] text-gray-500 dark:text-gray-400 leading-relaxed max-w-[560px] mb-9">
-          Building enterprise-grade web applications with React.js, TypeScript, and modern frontend
-          architecture. Passionate about crafting scalable, high-performance, and user-centric
-          digital experiences with clean, maintainable code. Driven by innovation, performance, and
-          delivering products that leave a lasting impact.
+          Building scalable, enterprise-grade web applications with React.js, TypeScript, and modern
+          frontend technologies. Experienced in frontend architecture, technical ownership, and
+          end-to-end feature delivery, with a strong focus on performance optimization, reusable
+          components, and maintainable code. Passionate about driving engineering excellence and
+          delivering impactful, user-centric digital experiences.
         </p>
 
         {/* CTAs */}
@@ -116,7 +117,7 @@ export default function Hero({
         {/* Stats */}
         <div className="flex flex-wrap gap-8 pt-7 border-t border-gray-200 dark:border-white/10">
           {[
-            { num: "5.6+", label: "Years Experience" },
+            { num: "6+", label: "Years Experience" },
             // { num: "4", label: "Companies" },
             { num: "15+", label: "Projects Delivered" },
             { num: "100%", label: "Client Focus" },

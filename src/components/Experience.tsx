@@ -16,7 +16,7 @@ export default function ExperienceSection({ experiences }: ExperienceProps) {
         <SectionHeader
           label="Career Journey"
           title="Work Experience"
-          subtitle="Over 5.6+ years of building enterprise-grade solutions across Banking, FinTech, Healthcare, and Governance domains."
+          subtitle="Over 6+ years of building enterprise-grade solutions across Banking, FinTech, Healthcare, and Governance domains."
         />
 
         {/* Timeline */}

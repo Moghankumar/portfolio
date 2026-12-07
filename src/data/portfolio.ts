@@ -56,7 +56,7 @@ export const skills: SkillCategory[] = [
 export const experiences: Experience[] = [
   {
     id: "tcs",
-    role: "System Engineer",
+    role: "Systems Engineer",
     company: "Tata Consultancy Services (TCS)",
     client: "Client: Standard Chartered Bank — Data Risk Assessment (DRA – PIA & DS)",
     duration: "Apr 2024 — Present",
@@ -64,11 +64,11 @@ export const experiences: Experience[] = [
     description:
       "Enterprise Data Risk Assessment platform used by Standard Chartered Bank to assess, monitor, and mitigate data-related risks across global business units through structured Privacy Impact Assessment and Data Sovereignty workflows.",
     bullets: [
-      "Engineered scalable enterprise frontend applications using React.js and Lit.js with reusable component architecture",
-      "Developed dynamic rule-driven workflows with complex form validations and secure Role-Based Access Control (RBAC)",
-      "Implemented performance-optimized UI components improving rendering efficiency and user experience",
-      "Performed end-to-end feature ownership from requirement analysis through production deployment",
-      "Resolved production issues through root cause analysis (RCA), improving system stability",
+      "Engineered scalable enterprise frontend applications using React.js and Lit.js with reusable component architecture, improving code maintainability and UI scalability.",
+      "Designed and developed dynamic rule-driven workflows with complex form validations, secure Role-Based Access Control (RBAC), and responsive UI components.",
+      "Contributed to frontend solution design and technical implementation, ensuring scalable, secure, and maintainable application architecture.",
+      "Owned end-to-end feature delivery, covering requirement analysis, technical design, development, API integration, testing coordination, and production releases.",
+      "Drove frontend technical discussions and contributed to architectural decisions, ensuring alignment with enterprise standards, scalability, and long-term maintainability.",
     ],
   },
   {
@@ -80,7 +80,7 @@ export const experiences: Experience[] = [
     description:
       "Led frontend architecture and development for multiple platforms serving thousands of end users across HealthCare, FinTech, and Workforce domains.",
     bullets: [
-      "Designed scalable web apps using React.js, Redux, Vue.js, Vuex, Material UI, SCSS delivering high-performance UIs",
+      "Designed and developed scalable, reusable UI components and responsive application interfaces emphasizing performance, maintainability, and engineering best practices.",
       "Integrated real-time communication via Sendbird — chat, voice, and video interactions",
       "Implemented secure financial data integration using Plaid API ensuring compliant data processing",
       "Led development for Happyworkin, Clyear, ACHC, AgentBuddy and Paygov platforms",
